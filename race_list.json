@@ -1,0 +1,173 @@
+{
+  "date": "20261227",
+  "races": [
+    {
+      "race_id": "202606050801",
+      "place": "中山",
+      "race_num": 1,
+      "grade": "",
+      "label": "中山  1R  2歳未勝利"
+    },
+    {
+      "race_id": "202606050802",
+      "place": "中山",
+      "race_num": 2,
+      "grade": "",
+      "label": "中山  2R  2歳未勝利"
+    },
+    {
+      "race_id": "202606050803",
+      "place": "中山",
+      "race_num": 3,
+      "grade": "",
+      "label": "中山  3R  2歳未勝利"
+    },
+    {
+      "race_id": "202606050804",
+      "place": "中山",
+      "race_num": 4,
+      "grade": "",
+      "label": "中山  4R  2歳1勝クラス"
+    },
+    {
+      "race_id": "202606050805",
+      "place": "中山",
+      "race_num": 5,
+      "grade": "",
+      "label": "中山  5R  2歳新馬"
+    },
+    {
+      "race_id": "202606050806",
+      "place": "中山",
+      "race_num": 6,
+      "grade": "",
+      "label": "中山  6R  2歳新馬"
+    },
+    {
+      "race_id": "202606050807",
+      "place": "中山",
+      "race_num": 7,
+      "grade": "",
+      "label": "中山  7R  3歳以上1勝クラス"
+    },
+    {
+      "race_id": "202606050808",
+      "place": "中山",
+      "race_num": 8,
+      "grade": "",
+      "label": "中山  8R  ハッピーエン"
+    },
+    {
+      "race_id": "202606050809",
+      "place": "中山",
+      "race_num": 9,
+      "grade": "",
+      "label": "中山  9R  グッドラック"
+    },
+    {
+      "race_id": "202606050810",
+      "place": "中山",
+      "race_num": 10,
+      "grade": "",
+      "label": "中山 10R  フェアウェル"
+    },
+    {
+      "race_id": "202606050811",
+      "place": "中山",
+      "race_num": 11,
+      "grade": "[G1]",
+      "label": "中山 11R [G1] 有馬記念"
+    },
+    {
+      "race_id": "202606050812",
+      "place": "中山",
+      "race_num": 12,
+      "grade": "",
+      "label": "中山 12R  ファイナルS"
+    },
+    {
+      "race_id": "202609050801",
+      "place": "阪神",
+      "race_num": 1,
+      "grade": "",
+      "label": "阪神  1R  2歳未勝利"
+    },
+    {
+      "race_id": "202609050802",
+      "place": "阪神",
+      "race_num": 2,
+      "grade": "",
+      "label": "阪神  2R  2歳未勝利"
+    },
+    {
+      "race_id": "202609050803",
+      "place": "阪神",
+      "race_num": 3,
+      "grade": "",
+      "label": "阪神  3R  2歳未勝利"
+    },
+    {
+      "race_id": "202609050804",
+      "place": "阪神",
+      "race_num": 4,
+      "grade": "",
+      "label": "阪神  4R  2歳新馬"
+    },
+    {
+      "race_id": "202609050805",
+      "place": "阪神",
+      "race_num": 5,
+      "grade": "",
+      "label": "阪神  5R  3歳以上障害未勝利"
+    },
+    {
+      "race_id": "202609050806",
+      "place": "阪神",
+      "race_num": 6,
+      "grade": "",
+      "label": "阪神  6R  2歳新馬"
+    },
+    {
+      "race_id": "202609050807",
+      "place": "阪神",
+      "race_num": 7,
+      "grade": "",
+      "label": "阪神  7R  3歳以上1勝クラス"
+    },
+    {
+      "race_id": "202609050808",
+      "place": "阪神",
+      "race_num": 8,
+      "grade": "",
+      "label": "阪神  8R  3歳以上2勝クラス"
+    },
+    {
+      "race_id": "202609050809",
+      "place": "阪神",
+      "race_num": 9,
+      "grade": "",
+      "label": "阪神  9R  フォーチュン"
+    },
+    {
+      "race_id": "202609050810",
+      "place": "阪神",
+      "race_num": 10,
+      "grade": "",
+      "label": "阪神 10R  サンクフルS"
+    },
+    {
+      "race_id": "202609050811",
+      "place": "阪神",
+      "race_num": 11,
+      "grade": "[OP]",
+      "label": "阪神 11R [OP] ギャラクシー"
+    },
+    {
+      "race_id": "202609050812",
+      "place": "阪神",
+      "race_num": 12,
+      "grade": "",
+      "label": "阪神 12R  カウントDS"
+    }
+  ]
+}

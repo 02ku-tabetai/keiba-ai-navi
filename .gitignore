@@ -1,0 +1,16 @@
+# Secrets & local-only configs
+config.json
+.env
+
+# Heavy race caches & raw HTML / backups
+race_*.json
+!race_list.json
+result_*.json
+target_races_*.json
+past_cache.html
+ai_studio_history.txt
+backup_models/
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store

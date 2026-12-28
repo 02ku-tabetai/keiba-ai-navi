@@ -1,0 +1,15 @@
+{
+  "method": "platt_common_val_c1",
+  "updated_at": "2026-12-28 10:40:58",
+  "val_races": 78,
+  "val_rows": 1181,
+  "total_graded_races": 390,
+  "win": {
+    "coef": 1.314752,
+    "intercept": 0.805104
+  },
+  "top3": {
+    "coef": 0.930327,
+    "intercept": -0.086022
+  }
+}

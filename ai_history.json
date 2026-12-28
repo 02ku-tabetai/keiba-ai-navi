@@ -1,0 +1,73 @@
+[
+  {
+    "updated_at": "2026-11-28 19:50:13",
+    "total_races": 120,
+    "total_horses": 1800,
+    "test_wide_roi": 97.8,
+    "loss_win": 0.2481,
+    "loss_top3": 0.4773
+  },
+  {
+    "updated_at": "2026-11-28 21:41:52",
+    "total_races": 380,
+    "total_horses": 5679,
+    "loss_win": 0.2333,
+    "loss_top3": 0.4546
+  },
+  {
+    "updated_at": "2026-11-28 23:47:25",
+    "total_races": 380,
+    "total_horses": 5679,
+    "loss_win": 0.2333,
+    "loss_top3": 0.4546
+  },
+  {
+    "updated_at": "2026-11-29 10:13:02",
+    "total_races": 380,
+    "total_horses": 5679,
+    "loss_win": 0.2345,
+    "loss_top3": 0.4522
+  },
+  {
+    "updated_at": "2026-11-30 07:20:21",
+    "total_races": 380,
+    "total_horses": 5679,
+    "loss_win": 0.2345,
+    "loss_top3": 0.4522
+  },
+  {
+    "updated_at": "2026-12-07 07:21:51",
+    "total_races": 382,
+    "total_horses": 5714,
+    "loss_win": 0.2344,
+    "loss_top3": 0.4538
+  },
+  {
+    "updated_at": "2026-12-13 18:52:18",
+    "total_races": 382,
+    "total_horses": 5714,
+    "loss_win": 0.2353,
+    "loss_top3": 0.451
+  },
+  {
+    "updated_at": "2026-12-14 07:21:33",
+    "total_races": 385,
+    "total_horses": 5763,
+    "loss_win": 0.2349,
+    "loss_top3": 0.4536
+  },
+  {
+    "updated_at": "2026-12-21 07:21:42",
+    "total_races": 388,
+    "total_horses": 5815,
+    "loss_win": 0.2322,
+    "loss_top3": 0.4511
+  },
+  {
+    "updated_at": "2026-12-28 10:40:59",
+    "total_races": 390,
+    "total_horses": 5849,
+    "loss_win": 0.2297,
+    "loss_top3": 0.4525
+  }
+]
